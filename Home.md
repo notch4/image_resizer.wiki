@@ -9,6 +9,8 @@ at first clone the helper file from this repositery to you project files
 after cloning this you need to call it where ever you want to use this library by calling
 `$this->load->helper('image');`
 
+
+
 # 2. using helper file
 
 it support two main functions:
@@ -22,7 +24,8 @@ it order to use it call the function:
 make_thumb_custom("image_name.jpg", 'uploads/name_of_your_folder');
 
 
-2. make_thumb_custom($filename, $folder, $width, $height)
+
+**make_thumb_custom($filename, $folder, $width, $height)**
 this is used to make custom thumb size of your image.
 
 it order to use it call the function:
